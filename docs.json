@@ -1,0 +1,11 @@
+{
+  "name": "Doostihaa Archive",
+  "theme": "#16A34A",
+  "noindex": false,
+  "sidebar": [
+    ["Archive", "/"],
+    ["Posts", [
+      ["دانلود فیلم بازی تمام شد با کیفیت عالی Full HD", "/posts/post-184846"]
+    ]]
+  ]
+}
